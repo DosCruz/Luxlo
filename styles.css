@@ -9,6 +9,10 @@
     .content {
         padding-top: 60vh;
     }
+
+    #tile1, #tile2 {
+        height: 200px;
+    }
 }
 
 /* tablet */
@@ -21,6 +25,10 @@
 
     .content {
         padding-top: 65vh;
+    }
+
+    #tile1, #tile2 {
+        height: 400px;
     }
 }
 
@@ -35,6 +43,10 @@
 
     .content {
         padding-top: 65vh;
+    }
+
+    #tile1, #tile2 {
+        height: 300px;
     }
 }
 
@@ -78,7 +90,7 @@ body {
 }
 
 h1 {
-    margin: 0;
+    margin: 30px;
     text-shadow:
         0 0 5px black,
         0 0 10px black,
@@ -103,15 +115,15 @@ h2 {
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
-    margin: 30px 0 0 0;
+    margin: 0 0 0 0;
 }
 
 .socials {
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
-    width: 80%;
-    margin: 0 10%;
+    width: 90%;
+    margin: 0 5%;
 }
 
 .tile {
@@ -122,22 +134,28 @@ h2 {
     align-items: flex-end;
 }
 
-#tile {
-    background-image: url(./images/Tile.png);
+#tile1 {
+    background-image: url(./images/Tile3.png);
     min-width: 80%;
-    height: 350px;
+    background-size: cover;
+    background-position: center;
+}
+
+#tile2 {
+    background-image: url(./images/Tile4.png);
+    min-width: 80%;
     background-size: cover;
     background-position: center;
 }
 
 .bi {
     color: #F5F6F9;
-    font-size: 1.5rem;
+    font-size: 1rem;
 }
 
 .custom-icon {
-    width: 1.5rem;
-    height: 1.5rem;
+    width: 1rem;
+    height: 1rem;
     fill: currentColor;
 }
 
